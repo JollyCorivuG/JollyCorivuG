@@ -1,11 +1,22 @@
-###  I’m JollyCorivuG 👋
+### Hi, I’m JollyCorivuG 👋
+
+A Computer Science student at **BUPT**, bridging **Backend Engineering** with **AI Agents & Knowledge Engineering**.
+
 ---
-- 🔭 I'm a Beijing University of Posts and Telecommunications Computer Science Major
-- 😄 Technology Stack: backend - **java > golang > cpp**, frontend - **vue**
-- 🌱 I'm currently learning about the **spring cloud** micro-services framework
-- 👯 I’m looking to collaborate on Big Internet factory
-- 🤔 I’m looking for help with Rare Earth mining, google, chatgpt...
-- 📫 How to reach me: 1547676099@qq.com
-- ⚡ Fun fact: Basketball, Billiards, CSGO
 
+#### 🔬 Research & Focus
+- **Research Interests:** Ontology Learning · AI Agents · Knowledge Extraction
+- **Currently Learning:** **AI Agents** (architectures, tool use, and reasoning)
 
+#### 🛠️ Tech Stack
+- **Backend:** `Java` > `Go` > `C++`
+- **Frontend:** `Vue`
+
+#### 🤝 Collaboration & Contact
+- **Looking for:** Open-source collaborations in AI/Backend & opportunities in **Big Tech**
+- **Email:** 1547676099@qq.com
+
+#### ⚡ Off the Keyboard
+- 🏀 Basketball & 🎱 Billiards
+- ♠️ Texas Hold'em & 🎲 Board Games
+- 🎮 FPS Player: CS:GO & Delta Force
