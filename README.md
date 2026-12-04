@@ -1,4 +1,3 @@
-My ![Visitor Count](https://profile-counter.glitch.me/JollyCorivuG/count.svg) visitor
 ###  I’m JollyCorivuG 👋
 ---
 - 🔭 I'm a Beijing University of Posts and Telecommunications Computer Science Major
@@ -8,9 +7,5 @@ My ![Visitor Count](https://profile-counter.glitch.me/JollyCorivuG/count.svg) vi
 - 🤔 I’m looking for help with Rare Earth mining, google, chatgpt...
 - 📫 How to reach me: 1547676099@qq.com
 - ⚡ Fun fact: Basketball, Billiards, CSGO
-
-### About My Github
----
-[![JollyCorivuG's GitHub | Languages Over Time](https://stats.quine.sh/JollyCorivuG/languages-over-time?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=JollyCorivuG)
 
 
